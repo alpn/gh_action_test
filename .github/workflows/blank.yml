@@ -33,7 +33,7 @@ jobs:
           sysctl hw.usermem
           ifconfig
           dig google.com @1.1.1.1
-          ping 1.1.1.1
+          ping -c 3 1.1.1.1
 
 
 
